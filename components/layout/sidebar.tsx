@@ -7,32 +7,44 @@ import { Button } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { 
   LayoutDashboard, 
-  Users, 
   Settings, 
-  CreditCard, 
-  Package
+  CheckSquare,
+  Calendar,
+  Target,
+  FileText,
+  Timer
 } from "lucide-react"
 
 const sidebarNavItems = [
   {
-    title: "Painel",
+    title: "Início",
     href: "/dashboard",
     icon: LayoutDashboard,
   },
   {
-    title: "Projetos",
-    href: "/projects",
-    icon: Package,
+    title: "Pomodoro",
+    href: "/pomodoro",
+    icon: Timer,
   },
   {
-    title: "Usuários",
-    href: "/users",
-    icon: Users,
+    title: "Tarefas",
+    href: "/tasks",
+    icon: CheckSquare,
   },
   {
-    title: "Faturamento",
-    href: "/billing",
-    icon: CreditCard,
+    title: "Calendário",
+    href: "/calendar",
+    icon: Calendar,
+  },
+  {
+    title: "Metas",
+    href: "/goals",
+    icon: Target,
+  },
+  {
+    title: "Notas",
+    href: "/notes",
+    icon: FileText,
   },
   {
     title: "Configurações",
@@ -52,9 +64,9 @@ export function Sidebar({ className }: SidebarProps) {
         <div className="px-3 py-2">
           <div className="mb-8 px-3">
             <h2 className="text-2xl font-bold tracking-tight bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-              IA SaaS
+              FocusFlow
             </h2>
-            <p className="text-xs text-muted-foreground mt-1">Plataforma com IA</p>
+            <p className="text-xs text-muted-foreground mt-1">Seu assistente de produtividade</p>
           </div>
           <ScrollArea className="h-[calc(100vh-120px)]">
             <div className="space-y-1">
